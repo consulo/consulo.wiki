@@ -2,6 +2,5 @@
   * [[Download info]]
 
 ### Develop Guide 
- * [[Setup]]
- * [[Opening & Building projects]]
+ * [[Setup -> Opening -> Building]]
  * [[Annotations]]
