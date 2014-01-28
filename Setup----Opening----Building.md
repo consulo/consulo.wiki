@@ -21,3 +21,7 @@ Sometimes plugins have depend on other plugins. You can see in module setup, lib
 
 `image TODO`
 
+If u found this depend. Create `dep` directory in root of project, and copy depend plugins. For example if u have like:
+
+ `consulo:Java` - it ill look like `dep/java` dir.
+
