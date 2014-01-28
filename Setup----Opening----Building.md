@@ -13,7 +13,7 @@
  * need register JDK7 as JDK with name `1.7`, and add `JDK_HOME/lib/tools.jar` to classpath.
  * need register Consulo as Consulo SDK with name `Consulo 1.SNAPSHOT`
 
-### Opening projects & buil
+### Opening projects & building
 
 Click `Actions -> Open project` and select dir of project.
 
