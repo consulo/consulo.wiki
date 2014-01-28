@@ -17,4 +17,7 @@
 
 Click `Actions -> Open project` and select dir of project.
 
-Sometimes plugins have depend on other plugins. 
+Sometimes plugins have depend on other plugins. You can see in module setup, librarties ill named like `consulo:PLUGIN_NAME`:
+
+`image TODO`
+
