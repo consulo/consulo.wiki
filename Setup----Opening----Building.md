@@ -17,11 +17,8 @@
 
 Click `Actions -> Open project` and select dir of project.
 
-Sometimes plugins have depend on other plugins. You can see in module setup, librarties ill named like `consulo:PLUGIN_NAME`:
+Sometimes plugins have depend on other plugins. You can see in plugin repo in README.md
 
-`image TODO`
+![Build Status](http://must-be.org:8080/vulcan_web/statusImage?name=consulo-lombok)
 
-If u found this depend. Create `dep` directory in root of project, and copy depend plugins. For example if u have like:
-
- `consulo:Java` - it ill look like `dep/java` dir.
-
+That why - u need first build depend plugins and then develop targeting plugin. 
