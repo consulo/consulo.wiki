@@ -21,12 +21,12 @@ Sometimes plugins have depend on other plugins. You can see in plugin repo in RE
 
 ![Build Status](http://must-be.org:8080/vulcan_web/statusImage?name=consulo-lombok)
 
-That why - u need first build depend plugins and then develop targeting plugin. When u build dep plugin, u need copy childs of `{DEP_PROJECT_DIR}/out/artifacts/dist` to `{TARGET_PROJECT_DIR}/dep` dir. It ill look like: 
+That why - u need first build depend plugins and then develop targeting plugin(`consulo` is not plugin, ignore it). When u build dep plugin, u need copy childs of `{DEP_PROJECT_DIR}/out/artifacts/dist` to `{TARGET_PROJECT_DIR}/dep` dir. It ill look like: 
 
-  consulo-lomnok/
-     dep/ 
-        java/
-        maven/    
+ * consulo-lombok/
+   *  dep/ 
+      *  java/
+      *  maven/    
 
 
 ### Build  
