@@ -1,4 +1,4 @@
-List of required plugins:
+### List of required plugins
  * Java
  * Xml
  * Properties
@@ -8,7 +8,7 @@ List of required plugins:
  * Scala (*only for consulo-scala repo*)
  * UI Designer
 
-Setup:
- * need register JDK6(or JDK7) as `1.6`, and add `JDK_HOME/lib/tools.jar` to classpath. (this is need?)
- * need register JDK7 as `1.7`, and add `JDK_HOME/lib/tools.jar` to classpath.
- * need register Consulo as `Consulo 1.SNAPSHOT`
+### Sdks
+ * need register JDK6(or JDK7) as JDK with name `1.6`, and add `JDK_HOME/lib/tools.jar` to classpath. (this is need?)
+ * need register JDK7 as JDK with name `1.7`, and add `JDK_HOME/lib/tools.jar` to classpath.
+ * need register Consulo as Consulo SDK with name `Consulo 1.SNAPSHOT`
