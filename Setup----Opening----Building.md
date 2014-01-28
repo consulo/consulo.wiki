@@ -30,3 +30,9 @@ That why - u need first build depend plugins and then develop targeting plugin(`
 
 
 ### Build  
+
+All projects of `consulo` organ. have artifact `dist`. All plugins with depend plugins - have artifact `plugin` + `dist`
+
+`dist` artifact - build project, in `{PROJECT}/out/artifacts/dist` and plugin ready to deploy or send to somebody
+
+`plugin` artifact - have inside copy of `dist` and copy of `dep` directory. It used for running, when plugin have depends.
