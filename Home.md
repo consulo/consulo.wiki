@@ -1,5 +1,5 @@
 ### First start
-  * [[Download info]]
+  * [[Download links]]
 
 ### Develop Guide 
  * [[Setup -> Opening -> Building]]
