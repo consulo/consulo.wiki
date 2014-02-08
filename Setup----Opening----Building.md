@@ -4,7 +4,7 @@
  * Properties
  * DevKit
  * Lombok
- * Groovy (*only for consulo-groovy plugin*)
+ * Groovy (*only for consulo-groovy repo*)
  * Scala (*only for consulo-scala repo*)
  * UI Designer
 
