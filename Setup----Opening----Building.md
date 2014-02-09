@@ -6,6 +6,7 @@
  * Lombok
  * Groovy (*only for consulo-groovy repo*)
  * Scala (*only for consulo-scala repo*)
+ * Ruby (*only for consulo-ruby repo*)
  * UI Designer
 
 ### Sdks
