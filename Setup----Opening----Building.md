@@ -2,7 +2,7 @@
  * Java
  * Xml
  * Properties
- * DevKit
+ * Plugin DevKit
  * Lombok
  * Groovy (*only for consulo-groovy repo*)
  * Scala (*only for consulo-scala repo*)
