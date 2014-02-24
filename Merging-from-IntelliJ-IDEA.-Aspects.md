@@ -1,2 +1,3 @@
-Method `com.intellij.psi.impl.source.tree.CompositeElement#createPsiNoLock` - new body, ignoring IntelliJ Code
+ * `com.intellij.psi.impl.source.tree.CompositeElement#createPsiNoLock` - new body
+ * `com.intellij.openapi.vfs.impl.local.FileWatcher#isUpToDate`  - removed
  
