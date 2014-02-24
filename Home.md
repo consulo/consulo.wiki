@@ -9,4 +9,4 @@ Currenly all staff of **Consulo** is unstable. It can crashed or throw exception
  * [[Setup -> Opening -> Building]]
  * [[Annotations]]
  * [[Migration from IntelliJ IDEA]]
- * [[Merge from IntelliJ IDEA. Aspects]]
+ * [[Merging from IntelliJ IDEA. Aspects]]
