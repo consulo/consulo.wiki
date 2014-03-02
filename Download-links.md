@@ -3,4 +3,5 @@ Download link:
   * [Mac](http://must-be.org:8080/vulcan_web/site/consulo/out/artifacts/dist/consulo-mac.zip)
   * [Linux](http://must-be.org:8080/vulcan_web/site/consulo/out/artifacts/dist/consulo-linux.zip)
 
-## Attention. When Vulcan is building Consulo - builds are not avaliable. Wait 5 minutes and try again
+# Attention
+#### When Vulcan is building Consulo - builds are not avaliable. Wait 5 minutes and try again
