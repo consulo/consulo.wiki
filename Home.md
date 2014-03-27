@@ -6,7 +6,7 @@ Currenly all staff of **Consulo** is unstable. It can crashed or throw exception
   * [[Download links]]
 
 ### Develop Guide 
- * [[Setup -> Opening -> Building]]
+ * [[Before developing]]
  * [[Annotations]]
  * [[Migration from IntelliJ IDEA]]
  * [[Merging from IntelliJ IDEA. Aspects]]
