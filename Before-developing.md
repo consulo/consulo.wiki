@@ -3,7 +3,7 @@ If you familary with Intellij IDAE, you easy make all below steps.
 
 ### 1. Install all required(!) plugins for developing
 
-1.1 `Clink File -> Settings -> Plugins`. Click button `Browes Repository`. 
+1.1 Click `File -> Settings -> Plugins`. Click button `Browes Repository`. 
 
 1.2 In list of plugins choose next plugins and click `[Install plugin]` button in right bar:
  * Java
