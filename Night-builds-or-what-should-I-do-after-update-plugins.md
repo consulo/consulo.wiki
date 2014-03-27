@@ -2,4 +2,4 @@ Sometimes after you update plugins from repository you may catch Java Error like
 
 NoSuchMethodError: com.intellij.openapi.projectRoots.ui.SdkPathEditor.(Ljava/lang/String;Lcom/intellij/openapi/roots/OrderRootType;Lcom/intellij/openapi/fileChooser/FileChooserDescriptor;Lcom/intellij/openapi/projectRoots/Sdk;)V: com.intellij.openapi.projectRoots.ui.SdkPathEditor.(Ljava/lang/String;Lcom/intellij/openapi/roots/OrderRootType;Lcom/intellij/openapi/fileChooser/FileChooserDescriptor;Lcom/intellij/openapi/projectRoots/Sdk;)V (show balloon)
 
-The most posible cause can be that new plugin's version was built on last kernel version which has some changes. To fix this error you should download last version of Consulo and copy directories `lib/` and `plugins/` from new kernel to `{CONSULO_HOME}` with apply changes. And reload IDE.
+The most posible cause can be that new plugin's version was built on last kernel version which has some changes. To fix this error you should download last version of Consulo [[Download links]] and copy directories `lib/` and `plugins/` from new kernel to `{CONSULO_HOME}` with apply changes. And reload IDE.
