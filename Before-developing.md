@@ -25,13 +25,13 @@ If you familary with Intellij IDAE, you easy make all below steps.
 
 2.3 Choose `Bundles` in `Global Settings`
 
-2.4 Click on 'Green Plus' and choose `JDK`.
+2.4 Click on 'Plus' and choose `JDK`.
 
 2.5 Choose path to JDK on your PC. Better to use JDK 1.7 or newer because some of plugins don't compile with JDK 1.6 and older. 
 
 NOTE: Change JDK name to 1.6 to not change `modules.xml` file.
 
-2.6 Click on 'Green Plus' and choose `Consulo Plugin SDK`.
+2.6 Click on 'Plus' and choose `Consulo Plugin SDK`.
 
 2.7 Choose path to direcoty where you installed Consulo IDE. (Consulo is the Consulo Plugin SDK itself)
 
