@@ -6,15 +6,10 @@ If you familary with Intellij IDAE, you easy make all below steps.
 1.1 Click `File -> Settings -> Plugins`. Click button `Browes Repository`. 
 
 1.2 In list of plugins choose next plugins and click `[Install plugin]` button in right bar:
- * Java
- * Xml
- * Properties
- * Plugin DevKit
- * Lombok
+ * Consulo Plugin DevKit
  * Groovy (*only for consulo-groovy repo*)
  * Scala (*only for consulo-scala repo*)
  * Ruby (*only for consulo-ruby repo*)
- * UI Designer
 
 1.3 Then click buttons `[close]` and `[OK]`. IDE automaticly install all chosen plugins and will restart itself.
 
