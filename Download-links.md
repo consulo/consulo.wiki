@@ -1,7 +1,17 @@
-## Download link:
   * [Windows](http://must-be.org/vulcan/site/consulo/out/artifacts/dist/consulo-win.zip)
   * [Mac](http://must-be.org/vulcan/site/consulo/out/artifacts/dist/consulo-mac.zip)
   * [Linux](http://must-be.org/vulcan/site/consulo/out/artifacts/dist/consulo-linux.zip)
+
+### If on Mac OS dont started 
+```
+cd /Applications/Consulo.app/bin/
+chmod 755 fsnotifier
+chmod 755 restarter
+
+cd /Applications/Consulo.app/Contents/MacOS/
+chmod 755 consulo
+chmod 755 consulo_appLauncher
+`
 
 
 
