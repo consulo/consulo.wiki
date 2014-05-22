@@ -11,7 +11,7 @@ chmod 755 restarter
 cd /Applications/Consulo.app/Contents/MacOS/
 chmod 755 consulo
 chmod 755 consulo_appLauncher
-`
+```
 
 
 
