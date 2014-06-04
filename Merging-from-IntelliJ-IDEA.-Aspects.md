@@ -4,7 +4,8 @@
  * `com.intellij.ide.structureView.newStructureView.StructureViewComponent#addCustomActions` - new method
 *  `com.intellij.execution.impl.RunConfigurable.MyToolbarAddAction#getTypesToShow` - 
 
-```     if (applicableTypes.size() < allTypes.length - 3) {
+```     
+        if (applicableTypes.size() < allTypes.length - 3) {
           return applicableTypes;
         }
 ``` 
