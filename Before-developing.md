@@ -40,7 +40,7 @@ Click `Actions -> Open project` and select dir of project.
 
 Most of plugins have dependes on other plugins. You can see the list of plugins in `README.md` file in plugin repository.
   
-![Build Status](http://must-be.org:8080/vulcan_web/statusImage?name=consulo-lombok)
+![Build Status](http://must-be.org/vulcan/statusImage?name=consulo-lombok)
 
 For build plugin first of all you should add to `{TARGET_PROJECT_DIR}` on your PC next directory:
 * {TARGET_PROJECT_DIR}/
