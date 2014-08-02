@@ -42,12 +42,9 @@ Most of plugins have dependes on other plugins. You can see the list of plugins 
   
 ![Build Status](http://must-be.org/vulcan/statusImage?name=consulo-lombok)
 
-For build plugin first of all you should add to `{TARGET_PROJECT_DIR}` on your PC next directory:
-* {TARGET_PROJECT_DIR}/
- * dep/
+For downloading dependencies, right on project dir and select 'Download/Update Dependencies'
 
-and into `dep/` directory you should copy dependes plugins.
-You may get it from `{~|USER_HOME}/.ConsuloData/config/plugins/` directory or if you don't install this plugins or they aren't in plugins repositories you should clone git repositories and make it from source.
+![](http://klikr.org/90738f1e32caacdc9bed3d1e8e35.png)
 
 ### Build  
 
