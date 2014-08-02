@@ -1,5 +1,5 @@
 Before start develop with Consulo IDE you should read this article and be sure that you done all steps in this article. 
-If you familary with Intellij IDAE, you easy make all below steps.
+If you familary with Intellij IDEA, you easy make all below steps.
 
 ### 1. Install all required(!) plugins for developing
 
