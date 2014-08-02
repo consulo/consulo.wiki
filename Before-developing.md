@@ -44,7 +44,7 @@ Most of plugins have dependes on other plugins. You can see the list of plugins 
 
 For downloading dependencies, right on project dir and select 'Download/Update Dependencies'
 
-![](http://klikr.org/90738f1e32caacdc9bed3d1e8e35.png)
+![Dependencies](http://klikr.org/ba35c4bae4a237ea9ddb6edef535.gif)
 
 ### Build  
 
