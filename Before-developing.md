@@ -52,8 +52,8 @@ For downloading dependencies, right on project dir and select 'Download/Update D
 
 All projects of `consulo` organ. have artifact `dist`. All plugins with depend plugins - have artifact `plugin` + `dist`
 
-![Artifacts](http://klikr.org/d43f740c13401cae35fe8889fc3b.gif)
-
 `dist` artifact - build project, in `{PROJECT}/out/artifacts/dist` and plugin ready to deploy or send to somebody
 
 `plugin` artifact - have inside copy of `dist` and copy of `dep` directory. It used for running, when plugin have depends.
+
+![Artifacts](http://klikr.org/d43f740c13401cae35fe8889fc3b.gif)
