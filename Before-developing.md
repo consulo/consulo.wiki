@@ -34,6 +34,8 @@ NOTE: Consulo SDK should has name as 'Consulo 1.SNAPSHOT'
 
 2.8 Click `[Apply]` and `[OK]`
 
+![Bundles](http://klikr.org/ecdf78521c854696220370b06b43.gif)
+
 ### Opening projects & building
 
 Click `Actions -> Open project` and select dir of project.
