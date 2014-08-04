@@ -5,7 +5,7 @@ Currenly all staff of **Consulo** is unstable. It can crashed or throw exception
 ### First start
   * [[Download links]]
 
-### Develop Guide 
+### Plugin Develop Guide 
  * [[Before developing]]
  * [[Night builds or what should I do after update plugins]]
  * [[Annotations]]
