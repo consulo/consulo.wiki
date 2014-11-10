@@ -15,4 +15,5 @@ For checking it u need go to:
 
 **And u ill see build number, if it equal to number at build server, u can download last plugin build**
 
-## Webserver time for drop plugin cache is about 30 minutes.
+## Webserver time for drop plugin cache is about 30 minutes. 
+## Build server tick is 10 minutes
