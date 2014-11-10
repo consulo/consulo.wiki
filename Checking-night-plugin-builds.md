@@ -13,5 +13,6 @@ For checking it u need go to:
 
 ![](http://klikr.org/390329aa0779bf63785f371e11ac.png)
 
-And u ill see build number, if it equal to number at build server, u can download last plugin build.
+**And u ill see build number, if it equal to number at build server, u can download last plugin build**
+
 
