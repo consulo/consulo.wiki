@@ -10,3 +10,4 @@ Currenly all staff of **Consulo** is unstable. It can crashed or throw exception
  * [[Night builds or what should I do after update plugins]]
  * [[Annotations]]
  * [[Migration from IntelliJ IDEA]]
+ * [[Checking night plugin builds]]
