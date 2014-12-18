@@ -19,7 +19,7 @@ If you need support installing or using Consulo, please email to [Valeriy Semenc
   * [[Night builds or what should I do after update plugins]]
 
 ## Plugin Development Guide 
- * [[Before developing]]
+ * [[Plugin-Development-Starter-Guide]]
  * [[Annotations]]
  * [[Migration from IntelliJ IDEA]]
  * [[Checking night plugin builds]]
