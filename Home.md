@@ -7,9 +7,9 @@ The ultimate goal of Consulo project is to make a single IDE for all programming
 ### Warning
 At this moment **Consulo** is still in beta and has no stable release versions. It can crash sometimes. If that happens, please report the crash information. Feel free to:
 
-*. use the built-in report system in the Consulo IDE,
+* use the built-in report system in the Consulo IDE,
 
-*. or [create an issue on GitHub](https://github.com/consulo/consulo/issues).
+* or [create an issue on GitHub](https://github.com/consulo/consulo/issues).
 
 ### Support
 If you need support installing or using Consulo, please email to [Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com).
