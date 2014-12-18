@@ -1,6 +1,10 @@
+### Important.
+This guide is for Consulo IDE & plugins developers. If you use Consulo for any other purpose, please proceed to the [Starter Guide](https://github.com/consulo/consulo/wiki/Starter-Guide).
+
+## Before you start
 Before you start developing plugins for/with Consulo IDE please read this article and make sure that you have passed all the following steps. Any experience with Intellij IDEA is helpful but not required at all.
 
-### 1. Install all plugins required for development.
+## 1. Install all plugins required for development.
 1.1 Open the `Browse Repositories` window.
 
 On Windows: `File -> Settings -> Plugins`.
@@ -44,7 +48,7 @@ _NOTE: Consulo SDK should be named 'Consulo 1.SNAPSHOT'_
 
 ![Bundles](http://klikr.org/ecdf78521c854696220370b06b43.gif)
 
-### Opening projects and downloading dependencies
+## Opening projects and downloading dependencies
 
 Click `Actions -> Open project` and select the path to the project.
 
@@ -56,7 +60,7 @@ To download dependencies, right click on the project directory and select 'Downl
 
 ![Dependencies](http://klikr.org/ba35c4bae4a237ea9ddb6edef535.gif)
 
-### Building
+## Building
 
 All projects of github.com/consulo have the `dist` artifact. All plugins with dependencies also have the `plugin`  artifact.
 
