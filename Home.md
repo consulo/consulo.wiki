@@ -2,6 +2,8 @@ Welcome to the Consulo IDE wiki!
 
 Consulo is a fork of [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community) with support of .Net (C#), Java, JavaScript (NodeJS) and other frameworks/languages. It is cross-platform and is available for Windows, MacOS and Linux.
 
+The ultimate goal of Consulo project is to make a single IDE for all programming languages.
+
 ### Warning
 At this moment **Consulo** is still in beta and has no stable release versions. It can crash sometimes. If that happens, please report the crash information. Feel free to choose any of the following ways:
 
