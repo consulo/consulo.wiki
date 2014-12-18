@@ -5,11 +5,11 @@ Consulo is a fork of [IntelliJ IDEA Community Edition](https://github.com/JetBra
 The ultimate goal of Consulo project is to make a single IDE for all programming languages.
 
 ### Warning
-At this moment **Consulo** is still in beta and has no stable release versions. It can crash sometimes. If that happens, please report the crash information. Feel free to choose any of the following ways:
+At this moment **Consulo** is still in beta and has no stable release versions. It can crash sometimes. If that happens, please report the crash information. Feel free to:
 
-1.  Via built-in report system in the Consulo IDE.
+*. use the built-in report system in the Consulo IDE,
 
-2.  By [creating an issue on GitHub](https://github.com/consulo/consulo/issues).
+*. or [create an issue on GitHub](https://github.com/consulo/consulo/issues).
 
 ### Support
 If you need support installing or using Consulo, please email to [Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com).
