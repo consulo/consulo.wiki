@@ -10,7 +10,7 @@ At this moment **Consulo** is still in beta and has no stable release versions. 
 2.  By [creating an issue on GitHub](https://github.com/consulo/consulo/issues).
 
 ### Support
-If you need support installing or using Consulo, please email to [Vitaliy Semenchuk](mailto:vistall.valeriy@gmail.com).
+If you need support installing or using Consulo, please email to [Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com).
 
 ## First steps
   * [[Download links]]
