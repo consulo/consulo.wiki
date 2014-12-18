@@ -24,9 +24,9 @@ Press the `Browse Repositories` button.
 ### 2. Install all SDK's required for development.
 2.1 Make sure that you have installed the **Java** plugin before you make this step.
 
-2.2 Open the Project Settings (Structure):
+2.2 Open the Project Structure:
 
-On Windows: `File -> Project Settings`
+On Windows: `File -> Project Structure`
 
 On MacOS: `File -> Project Structure` or `⌘;`
 
