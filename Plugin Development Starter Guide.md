@@ -34,7 +34,7 @@ On MacOS: `File -> Project Structure` or `⌘;`
 
 2.4 Press '+' and pick `JDK`.
 
-2.5 Choose path to JDK on your system. Better use JDK 1.6 - 1.7. **JDK 1.8-1.9 dont supported** Change name to **1.6**. 
+2.5 Choose path to JDK on your system. Better use JDK 1.6 - 1.7. **JDK 1.8-1.9 dont supported**. Change name to **1.6**. 
 
 2.6 Press '+' and choose `Consulo Plugin SDK`.
 
