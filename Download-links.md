@@ -1,7 +1,7 @@
-  * [Windows (with JRE)](http://must-be.org/vulcan/site/_consulo-distribution/4/out/consulo-win.zip)
-  * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/4/out/consulo-win-no-jre.zip)
-  * [MacOS](http://must-be.org/vulcan/site/_consulo-distribution/4/out/consulo-mac-no-jre.tar.gz)
-  * [Linux](http://must-be.org/vulcan/site/_consulo-distribution/4/out/consulo-linux.tar.gz)
+  * [Windows (with JRE)](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip)
+  * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win-no-jre.zip)
+  * [MacOS](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac-no-jre.tar.gz)
+  * [Linux](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
 
 
 If on **Mac OS** you are using other version of Java than 1.6, change *Consulo.app\Contents\Info.plist* from
