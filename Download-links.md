@@ -1,4 +1,4 @@
-  * [Windows (with JRE)](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip)
+  * [Windows (with JRE 32 bit)](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip)
   * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win-no-jre.zip)
   * [MacOS](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac-no-jre.tar.gz)
   * [Linux](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
