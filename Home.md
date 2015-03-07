@@ -21,5 +21,4 @@ If you need support installing or using Consulo, please email to [Valeriy Semenc
 ## Plugin Development Guide 
  * [[Plugin-Development-Starter-Guide]]
  * [[Annotations]]
- * [[Migration from IntelliJ IDEA]]
  * [[Checking night plugin builds]]
