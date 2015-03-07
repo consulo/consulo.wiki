@@ -1,1 +1,0 @@
-(need to write instructions on installing and using Consulo here)
