@@ -16,7 +16,6 @@ If you need support installing or using Consulo, please email to [Valeriy Semenc
 
 ## First steps
   * [[Download links]]
-  * [[Night builds or what should I do after update plugins]]
 
 ## Plugin Development Guide 
  * [[Plugin-Development-Starter-Guide]]
