@@ -59,7 +59,7 @@ Pick the first item in the list that best describes your problem and open it in 
 3. It is connected to a Consulo plugin or tool?
     * [Handlebars] (https://github.com/consulo/consulo-handlebars/issues)
     * [Java Coverage Agent](https://github.com/consulo/consulo-java-coverage-agent/issues)
-    * [JNF Grammar Kit](https://github.com/consulo/consulo-bnf/issues)
+    * [BNF Grammar Kit](https://github.com/consulo/consulo-bnf/issues)
     * [Maven](https://github.com/consulo/consulo-maven/issues)
     * [UI Designer](https://github.com/consulo/consulo-ui-designer/issues)
 
