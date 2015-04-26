@@ -38,6 +38,3 @@
  * `com.intellij.openapi.module.Module.getModuleFilePath` **dropped** due, Consulo **dont have module files**, all info stored in **.consulo** dir.
    Use `com.intellij.openapi.module.Module#getModuleDirPath` for it
  * .impl & .ipr files are not supported anymore. Now all module info stored in `.consulo` dir
-
-
-<!--Hello World-->
