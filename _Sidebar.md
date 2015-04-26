@@ -3,6 +3,7 @@
     * [Downloads](https://github.com/consulo/consulo/wiki/Download-links)
 * Development with Consulo IDE
     * General guides
+        * [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
         * [Nightly builds](https://github.com/consulo/consulo/wiki/Checking-night-plugin-builds)
     * Platform-specific guides
         * [Unity3d](https://github.com/consulo/consulo/wiki/Setting-up-Consulo-for-Unity3d-projects)
