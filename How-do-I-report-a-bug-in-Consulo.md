@@ -64,15 +64,15 @@ Pick the first item in the list that best describes your problem and open it in 
     * [UI Designer](https://github.com/consulo/consulo-ui-designer/issues)
 
 Search for the issue on the page you just opened. Your problem may be already tracked. If you have found an issue for your problem:
-    * If it is closed, there's may be a solution. Try using it.
-        * If that doesn't help, add a new comment and reopen the issue.
-    * If it's open, you can
-        * Add your data in a new comment.
-        * Add a "+1" comment to indicate the importance of the issue. This also subscribes you to the current issue. 
-        * Hit [subscribe] button on the right to subscribe to the current issue. 
 
-If you have not found an issue for your problem, create a new one.
+* If it is closed, there's may be a solution. Try using it.
+    * If that doesn't help, add a new comment and reopen the issue.
+* If it's open, you can
+    * Add your data in a new comment.
+    * Add a "+1" comment to indicate the importance of the issue. This also subscribes you to the current issue. 
+    * Hit [subscribe] button on the right to subscribe to the current issue. 
 
+If you have not found an issue for your problem, create a new one and provide the information that you've gathered on the previous step.
 
 
 
