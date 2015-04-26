@@ -17,29 +17,61 @@ Consulo uses GitHub Issue Tracker to keep tracks of bugs and their fixes. This p
 
 ## Determine if the bug is really a bug
 You should not file the issue, if you are:
-* Requesting support. If you have questions on installing or setting up Consulo, try the following:
-    * Read the Frequently Asked Questions
-    * Read a platform-specific guide.
-    * Email developer: (link here)
+* Requesting support. If you have questions on installing or setting up Consulo, there's a [guide on getting support](https://github.com/consulo/consulo/wiki/Getting-support) for you.
 * Proposing a new feature or idea. In this case do the same instructions as for a bug, but add a “[Feature proposal]” to the issue header.
 
 ## Check if you are using the latest version
-Please check if you are using the latest commit. If not, upgrade and check if the bug still exists. You can always get the latest version on the Downloads page.
+Please check if you are using the latest commit. If not, upgrade and check if the bug still exists. You can always get the latest version on the [Downloads page](https://github.com/consulo/consulo/wiki/Downloads).
 
 ## Perform a survey of your problem
-* What exactly has happened? If it's a visual glitch, make a screenshot.
-* Can you reproduce the bug? If you have the code, that produces the bug, save it.
+* What exactly has happened? If it's possible, make a screenshot.
+* Can you reproduce the bug?
+    * If you have the code that produces the bug, save it.
+    * If there's an action sequence that leads to an unexpected outcome, write it down.
 * Is there an error with a stacktrace? Save the stacktrace.
 
-## Getting support
-If you still have doubts about the bug reporting or need support, please email to:
-[Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com) for questions on development and contribution.
-[Nick Volynkin](mailto:nick.volynkin@gmail.com) for general questions.
+## Determine the right category for your problem
+The following links lead to the appropriate issue trackers for your problem. (All entries are sorted alphabetically and list several naming variants for better searching.) <br>
+Pick the first item in the list that best describes your problem and open it in a **new browser tab**. <br>
 
-You may write in English or Russian. Add “Consulo support” to the email theme.
+1. Is it connected to the [Consulo installation, preferences or GUI](https://github.com/consulo/consulo/issues)?
+2. Is it connected to a certain framework?
+    * [dotnet, .Net](https://github.com/consulo/consulo-dotnet)
+    * [JUnit](https://github.com/consulo/consulo-junit/issues)
+    * [NodeJS] (https://github.com/consulo/consulo-nodejs/issues)
+    * [TestNG] (https://github.com/consulo/consulo-testng/issues)
+    * [Unity3d] (https://github.com/consulo/consulo-unity3d/issues)
+2. Is it connected to a language? (refactoring, reformat, highlighting, parsing, resolving dependencies etc.)
+    * [Csharp, C#](https://github.com/consulo/consulo-csharp/issues)
+    * [CSS](https://github.com/consulo/consulo-css/issues)
+    * [Erlang] (https://github.com/consulo/consulo-erlang/issues)
+    * [Groovy](https://github.com/consulo/consulo-groovy/issues)
+    * [Java] (https://github.com/consulo/consulo-java/issues)
+    * [JavaScript](https://github.com/consulo/consulo-python/issues)
+    * [Lua] (https://github.com/consulo/consulo-lua/issues)
+    * [Napile] (https://github.com/consulo/consulo-napile/issues)
+    * [PHP](https://github.com/consulo/consulo-php/issues)
+    * [Python](https://github.com/consulo/consulo-python/issues)
+    * [Ruby] (https://github.com/consulo/consulo-ruby/issues)
+    * [SQL (no issues!)] (https://github.com/consulo/consulo-sql) 
+    * [Twig](https://github.com/consulo/consulo-twig/issues)
+    * [XML](https://github.com/consulo/consulo-xml/issues)
+3. It is connected to a Consulo plugin or tool?
+    * [Handlebars] (https://github.com/consulo/consulo-handlebars/issues)
+    * [Java Coverage Agent](https://github.com/consulo/consulo-java-coverage-agent/issues)
+    * [JNF Grammar Kit](https://github.com/consulo/consulo-bnf/issues)
+    * [Maven](https://github.com/consulo/consulo-maven/issues)
+    * [UI Designer](https://github.com/consulo/consulo-ui-designer/issues)
 
+Search for the issue on the page you just opened. Your problem may be already tracked. If you have found an issue for your problem:
+    * If it is closed, there's may be a solution. Try using it.
+        * If that doesn't help, add a new comment and reopen the issue.
+    * If it's open, you can
+        * Add your data in a new comment.
+        * Add a "+1" comment to indicate the importance of the issue. This also subscribes you to the current issue. 
+        * Hit [subscribe] button on the right to subscribe to the current issue. 
 
-
+If you have not found an issue for your problem, create a new one.
 
 
 
