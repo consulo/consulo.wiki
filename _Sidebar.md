@@ -1,6 +1,6 @@
 * [About Consulo IDE](https://github.com/consulo/consulo/wiki)
 * Installation and setup
-    * [Downloads](https://github.com/consulo/consulo/wiki/Download-links)
+    * [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
 * Development with Consulo IDE
     * General guides
         * [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
