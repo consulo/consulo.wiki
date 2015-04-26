@@ -1,7 +1,17 @@
+[This document is in development]
+<!-- Disclaimer!
+This document is currently in development. Before contributing, please read the following guidelines and contact author if necessary -->
+
+<!-- Type: Instruction -->
+<!-- Target audience: new and experienced Consulo users -->
+<!-- Document purpose: give instructions on getting a support -->
+<!-- Client: Consulo developers -->
+<!-- Author: nick.volynkin@gmail.com -->
+
 # Getting support
-If you need support, please do the following:
-* Read the [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
-* Read a platform-specific guide:
+If you need support, please try the following:
+* Read the [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions).
+* Read a platform-specific guide, if there is one:
     * [Unity3d](https://github.com/consulo/consulo/wiki/Setting-up-Consulo-for-Unity3d-projects)
 * Search for your issue in the repository issues. (How to find the appropriate repository).
 
