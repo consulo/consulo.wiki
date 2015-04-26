@@ -8,7 +8,7 @@
     * Platform-specific guides
         * [Unity3d](https://github.com/consulo/consulo/wiki/Setting-up-Consulo-for-Unity3d-projects)
 * Contributing to Consulo IDE
-    * [How do I report a bug in Consulo](https://github.com/consulo/consulo/wiki/How-to-report-a-bug-in-Consulo)
+    * [How do I report a bug in Consulo](https://github.com/consulo/consulo/wiki/How-do-I-report-a-bug-in-Consulo)
     * [Plugin development starter guide](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
     * [Migrating plugins from IntelliJ IDEA](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
     * [Lombok annotations](https://github.com/consulo/consulo/wiki/Annotations)
