@@ -13,10 +13,11 @@ If you need support, please try the following:
 * Read the [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions).
 * Read a platform-specific guide, if there is one:
     * [Unity3d](https://github.com/consulo/consulo/wiki/Setting-up-Consulo-for-Unity3d-projects)
-* Search for your issue in the repository issues. (How to find the appropriate repository).
 
-If that doesn't help, feel free to email the developers.
-* [Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com) for questions on development and contribution.
-* [Nick Volynkin](mailto:nick.volynkin@gmail.com) for general questions.
+<!-- Search for your issue in the repository issues. (How to find the appropriate repository). -->
 
-You may write in English or Russian. Add “Consulo support” to the email theme.
+In any case, feel free to email the developers.
+* [Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com?subject=Consulo support) for questions on development and contribution.
+* [Nick Volynkin](mailto:nick.volynkin@gmail.com?subject=Consulo support) for general questions.
+
+You may write in English or Russian.
