@@ -1,5 +1,4 @@
-# DEPRECATED
+## Deprecated page
 
-
-[New Link](https://github.com/consulo/consulo/wiki/Downloads)
+Page moved to [New Link](https://github.com/consulo/consulo/wiki/Downloads)
 
