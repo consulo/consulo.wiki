@@ -1,4 +1,4 @@
-Currently while developing Consulo u can access to all [Lombok](http://projectlombok.org/) annotations. And some others:
+In deveopment of Consulo you can use any [Lombok](http://projectlombok.org/) annotations, plus the following:
 
 * `@org.consulo.lombok.annotations.Bundle`
 
