@@ -1,7 +1,4 @@
-
-
 ## Download links
-
   * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win-no-jre.zip)
   * [Windows (includes 32-bit JRE)](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip). (Pick this build if you don't need a JRE installed on your system. Consulo will use its own preinstalled copy of JRE.)
   * [MacOS](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac-no-jre.tar.gz)
