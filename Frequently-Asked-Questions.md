@@ -11,7 +11,7 @@ Memory limits. For default Consulo have memory limit 512 mb(and 750 for x64 bit)
 
 ![](http://klikr.org/843f0cef2655e139393575af032c.png)
 
-You can extend limit by editing file consulo[x64].vmoptions in *bin* directory (**Applications/Consulo.app/Contents/bin** for MacOS)
+You can extend limit by editing file **consulo[x64].vmoptions** in **bin** directory (**Applications/Consulo.app/Contents/bin** for MacOS)
 
 And change this line
 
