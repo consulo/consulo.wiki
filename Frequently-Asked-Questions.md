@@ -26,3 +26,7 @@ replace it with the following:
 ```
 This will raise available memory limit to 1024 Mb.
 
+**Q. I can not download a plugin for Consulo. What should I do?**
+
+A. Sometimes latest plugin builds are unavailable for download. There's an [instruction on resolving this issue](https://github.com/consulo/consulo/wiki/Plugins-unavailable-for-download).
+
