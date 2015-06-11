@@ -1,28 +1,28 @@
-<!-- Disclaimer!
-This document is currently in development. Before contributing, please read the following guidelines and contact author if necessary -->
-
 <!-- Type: FAQ page -->
 <!-- Target audience: new and experienced users of Consulo -->
 <!-- Document purpose: provide instructions on most common issues with Consulo installation and setup -->
 <!-- Client: Consulo developers -->
-<!-- Author: nick.volynkin@gmail.com -->
 
-Memory limits. For default Consulo have memory limit 512 mb(and 750 for x64 bit). But often(when u have big projects or too many dependencies) - this limit will provide perfomance issue(freeze for few seconds). You can watch memory usage when enabled *Show memory indicator* in *File* -> *Settings(Preferences)* -> *Appearance* -> *Show memory indicator*
+
+**Q. Consulo has low performance (e.g. freezes) when working on a large project. How do I make it faster?**
+
+A. This may be a memory-related issue. By default memory available to Consulo is limited at 512 Mb on x32 bit OS or 750 Mb on x64 bit OS. Often when working on a project which is large or has many dependencies Consulo requires more available memory for higher performance.
+
+To see current memory usage enable `Show memory indicator` in `File` > `Settings(Preferences)` > `Appearance` > `Show memory indicator` 
 
 ![](http://klikr.org/843f0cef2655e139393575af032c.png)
 
-You can extend limit by editing file **consulo[x64].vmoptions** in **bin** directory (**Applications/Consulo.app/Contents/bin** for MacOS)
-
-And change this line
+You can extend the limit by editing file `consulo[x64].vmoptions` in `bin` directory (`Applications/Consulo.app/Contents/bin` for OS X).
+ 
+Find the line starting with `-Xmx`:
 
 ```
--Xms128m
 -Xmx750m
 ```
-to
+replace it with the following:
+
 ```
--Xms128m
 -Xmx1024m
 ```
+This will raise available memory limit to 1024 Mb.
 
-It will give 1 Gb memory for application
