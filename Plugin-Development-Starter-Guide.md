@@ -1,5 +1,7 @@
+<!--
 ### Important.
 This guide is for Consulo IDE & plugins developers. If you use Consulo for any other purpose, please proceed to the [Starter Guide](https://github.com/consulo/consulo/wiki/Starter-Guide).
+-->
 
 ## Before you start
 Before you start developing plugins for/with Consulo IDE please read this article and make sure that you have passed all the following steps. Any experience with Intellij IDEA is helpful but not required at all.
