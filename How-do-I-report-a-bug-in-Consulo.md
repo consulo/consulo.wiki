@@ -1,21 +1,16 @@
-[This document is in development]
-
-<!-- Disclaimer!
-This document is currently in development. Before contributing, please read the following guidelines and contact author if necessary -->
-
 <!-- Instruction: How do I report a bug in Consulo -->
 <!-- Target audience: Consulo users that experience a problem with using Consulo -->
 <!-- Document purpose: help users make better bug reports. -->
 <!-- Client: Consulo developers -->
 <!-- Author: nick.volynkin@gmail.com -->
-# How do I report a bug in Consulo.
-## Why to report bugs?
+# How do I report a bug in Consulo
+## What is the importance of reporting the bugs?
 Reporting bugs is your contribution to the open-source community and in particular, to the Consulo IDE development.
-If your bug report is effective, chances are higher that it will get fixed. This instruction will help you make a most effective bug report.
+If your bug report is accurate, there are higher chances that it will get fixed. This instruction will help you make the most effective bug report.
 ## How to report bugs?
-Consulo uses GitHub Issue Tracker to keep tracks of bugs and their fixes. This page will guide you through the steps required to file a good and detailed report.
+Consulo uses GitHub Issue Tracker to keep track of the bugs and proposals. This page will guide you through the steps required to file a good and detailed report.
 
-## Determine if the bug is really a bug
+## Determine the authenticity of the bug
 You should not file the issue, if you are:
 * Requesting support. If you have questions on installing or setting up Consulo, there's a [guide on getting support](https://github.com/consulo/consulo/wiki/Getting-support) for you.
 * Proposing a new feature or idea. In this case do the same instructions as for a bug, but add a “[Feature proposal]” to the issue header.
@@ -30,9 +25,9 @@ Please check if you are using the latest commit. If not, upgrade and check if th
     * If there's an action sequence that leads to an unexpected outcome, write it down.
 * Is there an error with a stacktrace? Save the stacktrace.
 
-## Determine the right category for your problem
-The following links lead to the appropriate issue trackers for your problem. (All entries are sorted alphabetically and list several naming variants for better searching.) <br>
-Pick the first item in the list that best describes your problem and open it in a **new browser tab**. <br>
+## Determine the right category to your problem
+The following links lead to the appropriate issue trackers for your problem. (All entries are sorted alphabetically and listed in several naming variants for better searching.) <br>
+Pick the first item on the list that best describes your problem and open it in a **new browser tab**. <br>
 
 1. Is it connected to the [Consulo installation, preferences or GUI](https://github.com/consulo/consulo/issues)?
 2. Is it connected to a certain framework?
@@ -63,7 +58,7 @@ Pick the first item in the list that best describes your problem and open it in 
     * [Maven](https://github.com/consulo/consulo-maven/issues)
     * [UI Designer](https://github.com/consulo/consulo-ui-designer/issues)
 
-Search for the issue on the page you just opened. Your problem may be already tracked. If you have found an issue for your problem:
+Search the issue on the page you just opened. Your problem may be already tracked. If you have found an issue for your problem:
 
 * If it is closed, there's may be a solution. Try using it.
     * If that doesn't help, add a new comment and reopen the issue.
@@ -72,7 +67,7 @@ Search for the issue on the page you just opened. Your problem may be already tr
     * Add a "+1" comment to indicate the importance of the issue. This also subscribes you to the current issue. 
     * Hit [subscribe] button on the right to subscribe to the current issue. 
 
-If you have not found an issue for your problem, create a new one and provide the information that you've gathered on the previous step.
+If you have not found an issue to your problem, create a new one and provide the information that you've gathered on the previous step.
 
 
 
