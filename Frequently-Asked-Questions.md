@@ -12,7 +12,7 @@ To see current memory usage enable `Show memory indicator` in `File` > `Settings
 
 ![](http://klikr.org/843f0cef2655e139393575af032c.png)
 
-You can extend the limit by editing file `consulo[x64].vmoptions` in `bin` directory (`Applications/Consulo.app/Contents/bin` for OS X).
+You can extend the limit by editing file `consulo[x64].vmoptions`(or `idea.vmoptions` on OS X) in `bin` directory (`Applications/Consulo.app/Contents/bin` for OS X).
  
 Find the line starting with `-Xmx`:
 
