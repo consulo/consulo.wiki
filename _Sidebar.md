@@ -1,6 +1,7 @@
 * [Home](https://github.com/consulo/consulo/wiki)
 * Installation and setup
 	* [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
+	* [Setting up Consulo for Unity3d](https://github.com/consulo/consulo-unity3d/wiki/1.-Setup-and-Usage)
 * Troubleshooting
 	* [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
 	* [How do I report a bug in Consulo](https://github.com/consulo/consulo/wiki/How-do-I-report-a-bug-in-Consulo)
