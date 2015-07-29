@@ -5,7 +5,7 @@
   * [MacOS*](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac-no-jre.tar.gz)
   * [Linux*](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
 
-`* dont included JRE, required preinstalled JRE or JDK min. version is 1.6
+```* dont included JRE, required preinstalled JRE or JDK min. version is 1.6```
 
 ## If download is unavailable
 We use the [Vulcan] (http://must-be.org/vulcan) build server. While it builds Consulo and its plugins, downloads may be unavailable. That is indicated with a [BUILDING] label next to the module name.
