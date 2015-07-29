@@ -3,9 +3,9 @@
   * [Windows (includes 32-bit JRE)](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip). (Pick this build if you don't need a JRE installed on your system. Consulo will use its own preinstalled copy of JRE.)
   * [Windows (includes 64-bit JRE)](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win64.zip). (Pick this build if you don't need a JRE installed on your system. Consulo will use its own preinstalled copy of JRE.)
   * [MacOS*](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac-no-jre.tar.gz)
-  * [Linux*(http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
+  * [Linux*](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
 
-* - dont included JRE, required preinstalled JRE or JDK min. version is 1.6
+`* dont included JRE, required preinstalled JRE or JDK min. version is 1.6
 
 ## If download is unavailable
 We use the [Vulcan] (http://must-be.org/vulcan) build server. While it builds Consulo and its plugins, downloads may be unavailable. That is indicated with a [BUILDING] label next to the module name.
