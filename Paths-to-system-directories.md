@@ -4,13 +4,20 @@
           - config
              - plugins
           - system
+             - log 
    * **Windows Vista, 7, 8, 8.1, 10:**
       - `${system-drive}/Documents and Settings/${user-name}/.ConsuloData`
-
+          - config
+             - plugins
+          - system
+             - log 
 ### Linux
    *  **Any:** 
       - `${home-directory}/.ConsuloData`
-
+          - config
+             - plugins
+          - system
+             - log 
 ### Mac OS
    * **Any**
   
