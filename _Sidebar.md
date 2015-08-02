@@ -7,7 +7,7 @@
 	* [How do I report a bug in Consulo](https://github.com/consulo/consulo/wiki/How-do-I-report-a-bug-in-Consulo)
 	* [Getting support](https://github.com/consulo/consulo/wiki/Getting-support)
 	* [Plugins unavailable for download](https://github.com/consulo/consulo/wiki/Plugins-unavailable-for-download)
-        * [Paths to settings directories]
+        * [Paths to settings directories](https://github.com/consulo/consulo/wiki/Paths-to-system-directories)
 * Contributing to the Consulo IDE
 	* [Setting up environment for plugin development](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
 	* [Migrating plugins from IntelliJ IDEA](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
