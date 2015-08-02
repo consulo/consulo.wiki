@@ -11,6 +11,7 @@
              - plugins
           - system
              - log 
+
 ### Linux
    *  **Any:** 
       - `${home-directory}/.ConsuloData`
