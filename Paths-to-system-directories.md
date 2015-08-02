@@ -1,6 +1,6 @@
 ### Windows
 
-    * Windows XP `{system-drive}/Users/{user-name}/.ConsuloData`
+    * Windows XP 
 
     * Windows Vista, 7, 8, 8.1, 10
 
