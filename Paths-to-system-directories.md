@@ -5,7 +5,7 @@
       - `${system-drive}/Documents and Settings/${user-name}/.ConsuloData`
 
 ### Linux
-   *  **** 
+   *  **Any:** 
       - `${home-directory}/.ConsuloData`
 
 ### Mac OS
