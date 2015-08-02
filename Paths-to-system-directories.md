@@ -22,4 +22,6 @@
 
 ### Mac OS
    * **Any**
-  
+     - `~/Library/Preferences/ConsuloData` - configuration directory
+     - `~/Library/Application Support/ConsuloData` - plugin directory
+     - `~/Library/Logs/ConsuloData` - log directory
