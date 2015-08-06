@@ -1,11 +1,11 @@
 ### Windows
    * **Windows XP:**
-      - `${system-drive}/Users/${user-name}/.ConsuloData`
+      - `${system-drive}/Documents and Settings/${user-name}/.ConsuloData`
           - config - configuration directory
           - config/plugins - plugin directory
           - system/log - log directory
    * **Windows Vista, 7, 8, 8.1, 10:**
-      - `${system-drive}/Documents and Settings/${user-name}/.ConsuloData`
+      - `${system-drive}/Users/${user-name}/.ConsuloData`
           - config - configuration directory
           - config/plugins - plugin directory
           - system/log - log directory
