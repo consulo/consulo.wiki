@@ -1,5 +1,5 @@
 * [Home](https://github.com/consulo/consulo/wiki)
-* [Out supporters](https://github.com/consulo/consulo/wiki/Our-supporters)
+* [Our supporters](https://github.com/consulo/consulo/wiki/Our-supporters)
 * Installation and setup
 	* [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
 	* [Setting up Consulo for Unity3d](https://github.com/consulo/consulo-unity3d/wiki/1.-Setup-and-Usage)
