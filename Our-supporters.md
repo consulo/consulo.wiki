@@ -2,4 +2,4 @@
 
 [Pragmatix](http://pragmatix-corp.com/) - represented by Denis Shevchenko
 
-For some information you can email @VISTALL
+For some information you can email [Valeriy Semenchuk](https://github.com/VISTALL)
