@@ -1,4 +1,5 @@
 * [Home](https://github.com/consulo/consulo/wiki)
+* [Out supporters](https://github.com/consulo/consulo/wiki/Our-supporters)
 * Installation and setup
 	* [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
 	* [Setting up Consulo for Unity3d](https://github.com/consulo/consulo-unity3d/wiki/1.-Setup-and-Usage)
@@ -12,5 +13,5 @@
 	* [Setting up environment for plugin development](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
 	* [Migrating plugins from IntelliJ IDEA](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
 	* [Lombok annotations](https://github.com/consulo/consulo/wiki/Annotations)
-
+* Powered with helps:
 
