@@ -1,4 +1,4 @@
-![](http://pragmatix-corp.com/images/logo_text.png) 
+![](http://pragmatix-corp.com/images/logo.png) 
 
 [Pragmatix](http://pragmatix-corp.com/) - Denis Shevchenko founder of Pragmatix
 
