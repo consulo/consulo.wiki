@@ -15,4 +15,4 @@
 	* [Annotations](https://github.com/consulo/consulo/wiki/Annotations)
 	* [UI](https://github.com/consulo/consulo/wiki/UI)
 	* Etc
-		* [Migrating plugins from IntelliJ IDEA](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
+		* [Migrating from IntelliJ](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
