@@ -11,6 +11,8 @@
 	* [Plugins unavailable for download](https://github.com/consulo/consulo/wiki/Plugins-unavailable-for-download)
 * Contributing to the Consulo IDE
 	* [Setting up environment for plugin development](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
-	* [Migrating plugins from IntelliJ IDEA](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
-	* [Lombok annotations](https://github.com/consulo/consulo/wiki/Annotations)
-* SDK Overview
+* [SDK Overview](https://github.com/consulo/consulo/wiki/SDK_Overview)
+	* [Annotations](https://github.com/consulo/consulo/wiki/Annotations)
+	* [UI](https://github.com/consulo/consulo/wiki/UI)
+	* Etc
+		* [Migrating plugins from IntelliJ IDEA](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
