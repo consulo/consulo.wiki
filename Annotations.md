@@ -1,6 +1,6 @@
 In deveopment of Consulo you can use any [Lombok](http://projectlombok.org/) annotations, plus the following:
 
-* `@org.consulo.lombok.annotations.Bundle`
+* `@consulo.lombok.annotations.Bundle`
 
   *from*
 
@@ -32,7 +32,7 @@ In deveopment of Consulo you can use any [Lombok](http://projectlombok.org/) ann
                 }
 
 
-* `@org.consulo.lombok.annotations.Logger`
+* `@consulo.lombok.annotations.Logger`
 
   *from*
 
@@ -69,7 +69,7 @@ In deveopment of Consulo you can use any [Lombok](http://projectlombok.org/) ann
                 }
 
 
-* `@org.consulo.lombok.annotations.ProjectService`
+* `@consulo.lombok.annotations.ProjectService`
 
   *from*
 
@@ -89,7 +89,7 @@ In deveopment of Consulo you can use any [Lombok](http://projectlombok.org/) ann
                 }
 
 
-* `@org.consulo.lombok.annotations.ModuleService`
+* `@consulo.lombok.annotations.ModuleService`
 
   *from*
 
@@ -109,7 +109,7 @@ In deveopment of Consulo you can use any [Lombok](http://projectlombok.org/) ann
                 }
 
 
-* `@org.consulo.lombok.annotations.ArrayFactoryFields`
+* `@consulo.lombok.annotations.ArrayFactoryFields`
 
   *from*
 
