@@ -49,7 +49,7 @@ In deveopment of Consulo you can use any [Lombok](http://projectlombok.org/) ann
                 }
 
 
-* `@org.consulo.lombok.annotations.ApplicationService`
+* `@consulo.lombok.annotations.ApplicationService`
 
   *from*
 
