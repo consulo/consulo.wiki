@@ -1,7 +1,11 @@
 ## Links
 
 ##### general builds (with bundled jre)
- not available for now
+  * [Windows x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip)
+  * [Windows x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win64.zip)
+
+  * [Linux x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
+  * [Linux x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux64.tar.gz)
 
 ##### advanced builds (without jre)
   * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win-no-jre.zip)
