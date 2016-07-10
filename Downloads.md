@@ -1,6 +1,12 @@
 ## Links
 
-unavailable for now
+##### general builds (with bundled jre)
+ not available for now
+
+##### advanced builds (without jre)
+  * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win-no-jre.zip)
+  * [MacOS](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac-no-jre.tar.gz)
+  * [Linux](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux-no-jre.tar.gz)
 
 ```Builds without bundled JRE, required preinstalll JRE or JDK with min. version 1.8```
 
