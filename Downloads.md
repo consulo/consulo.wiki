@@ -4,7 +4,7 @@
   * [Windows x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win64.zip). 
   * [MacOS x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac.tar.gz)
   * [Linux x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
-  * [Linux x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux64.tar.gz)
+  * [Linux x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux64.tar.gz)
 
 #### Advanced builds (without jre)
   * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win-no-jre.zip)
