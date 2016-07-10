@@ -1,7 +1,7 @@
 ## Links
-#### Main builds
-  * [Windows x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip). (Pick this build its don't need a JRE installed on your system. Consulo will use its own preinstalled copy of JRE.)
-  * [Windows x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win64.zip). (Pick this build its don't need a JRE installed on your system. Consulo will use its own preinstalled copy of JRE.)
+#### Main builds (with bundled jre)
+  * [Windows x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip).
+  * [Windows x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win64.zip). 
   * [MacOS x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac.tar.gz)
   * [Linux x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
   * [Linux x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux64.tar.gz)
