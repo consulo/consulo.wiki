@@ -3,9 +3,9 @@
 ##### general builds (with bundled jre)
   * [Windows x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win.zip)
   * [Windows x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win64.zip)
+  * [MacOS](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac64.tar.gz)
   * [Linux x32](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux.tar.gz)
   * [Linux x64](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-linux64.tar.gz)
-  * [MacOS](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-mac64.tar.gz)
 
 ##### advanced builds (without jre)
   * [Windows](http://must-be.org/vulcan/site/_consulo-distribution/out/consulo-win-no-jre.zip)
