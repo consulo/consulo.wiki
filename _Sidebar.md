@@ -6,7 +6,6 @@
 	* [Paths to system directories](https://github.com/consulo/consulo/wiki/Paths-to-system-directories)
 * Troubleshooting
 	* [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
-	* [How do I report a bug in Consulo](https://github.com/consulo/consulo/wiki/How-do-I-report-a-bug-in-Consulo)
 	* [Getting support](https://github.com/consulo/consulo/wiki/Getting-support)
 	* [Plugins unavailable for download](https://github.com/consulo/consulo/wiki/Plugins-unavailable-for-download)
 * Contributing to the Consulo IDE
