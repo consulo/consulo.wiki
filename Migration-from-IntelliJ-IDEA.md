@@ -5,7 +5,7 @@
     * RegExp > **com.intellij.regexp**
     * Images > **com.intellij.images**
  * Added plugin named **Core** have id **com.intellij**. It holder for all extensions/actions/extensionPoints for platform
- * IDEA build number **!=** Consulo build number. That why since-build & until-build tag will not work (if it has idea build)
+ * IDEA build number **!=** Consulo build number. That why since-build & until-build tag will not work (if it has idea build number)
  * Now some IntelliJ Platform plugins ids is not working anymore
     * **com.intellij.modules.lang** > not need to write. It will throw 'plugin not found'
     * **com.intellij.modules.platform** > not need to write. It will throw 'plugin not found'
