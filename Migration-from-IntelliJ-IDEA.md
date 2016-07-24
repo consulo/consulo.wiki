@@ -7,14 +7,14 @@
  * Added plugin named **Core** have id **com.intellij**. It holder for all extensions/actions/extensionPoints for platform
  * IDEA build number != Consulo build number
  * Now some IntelliJ Platform plugins ids is not working anymore
-    * **com.intellij.modules.lang** > not need to write. It will say that it not found
-    * **com.intellij.modules.platform** > not need to write. It will say that it not found
-    * **com.intellij.modules.vcs** > not need to write. It will say that it not found
-    * **com.intellij.modules.xdebugger** > not need to write. It will say that it not found
-    * **com.intellij.modules.ultimate** > obsolote
-    * **com.intellij.modules.ruby** > obsolote. Use **org.consulo.ruby**. See [plugin repo](https://github.com/consulo-incubator/consulo-ruby)
-    * **com.intellij.modules.python** > obsolote. Use **org.consulo.python**. See [plugin repo](https://github.com/consulo/consulo-python)
-    * **com.intellij.modules.objc** > obsolote
+    * **com.intellij.modules.lang** > not need to write. It will throw 'plugin not found'
+    * **com.intellij.modules.platform** > not need to write. It will throw 'plugin not found'
+    * **com.intellij.modules.vcs** > not need to write. It will throw 'plugin not found'
+    * **com.intellij.modules.xdebugger** > not need to write. It will throw 'plugin not found'
+    * **com.intellij.modules.ultimate** > obsolete (we don't have Ultimate version)
+    * **com.intellij.modules.ruby** > obsolete. Use **org.consulo.ruby**. See [plugin repo](https://github.com/consulo-incubator/consulo-ruby)
+    * **com.intellij.modules.python** > obsolete. Use **org.consulo.python**. See [plugin repo](https://github.com/consulo/consulo-python)
+    * **com.intellij.modules.objc** > obsolete (we don't have ObjC implementation)
 
 ### API changes
  * Parsing API changes:
