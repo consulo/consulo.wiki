@@ -5,11 +5,12 @@
     * RegExp > **com.intellij.regexp**
     * Images > **com.intellij.images**
  * Added plugin named **Core** have id **com.intellij**. It holder for all extensions/actions/extensionPoints for platform
+ * IDEA build number != Consulo build number
  * Now some IntelliJ Platform plugins ids is not working anymore
-    * **com.intellij.modules.lang** > not need to write. It ill say that it not found
-    * **com.intellij.modules.platform** > not need to write. It ill say that it not found
-    * **com.intellij.modules.vcs** > not need to write. It ill say that it not found
-    * **com.intellij.modules.xdebugger** > not need to write. It ill say that it not found
+    * **com.intellij.modules.lang** > not need to write. It will say that it not found
+    * **com.intellij.modules.platform** > not need to write. It will say that it not found
+    * **com.intellij.modules.vcs** > not need to write. It will say that it not found
+    * **com.intellij.modules.xdebugger** > not need to write. It will say that it not found
     * **com.intellij.modules.ultimate** > obsolote
     * **com.intellij.modules.ruby** > obsolote. Use **org.consulo.ruby**. See [plugin repo](https://github.com/consulo-incubator/consulo-ruby)
     * **com.intellij.modules.python** > obsolote. Use **org.consulo.python**. See [plugin repo](https://github.com/consulo/consulo-python)
