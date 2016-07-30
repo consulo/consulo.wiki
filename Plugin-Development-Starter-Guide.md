@@ -40,6 +40,8 @@ On MacOS: `File -> Project Structure` or `⌘;`
 
 _NOTE: JDK should be named '1.6'_
 
+(repeat the same with JDK name '1.8')
+
 2.6 Press '+' and choose `Consulo Plugin SDK`.
 
 2.7 Choose path to the Consulo IDE install directory. (Consulo is the Consulo Plugin SDK itself)
