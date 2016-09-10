@@ -1,3 +1,6 @@
+### Actual to 2+ version
+---
+
 ### Platform changes
  * Plugin removed from platform. They plugin ids:
     * Java > **org.consulo.java** (and removed his old id, **com.intellij.modules.java** )
