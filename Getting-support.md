@@ -16,6 +16,5 @@ If you need support, please try the following:
 In any case, feel free to email the developers.
 
 * [Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com?subject=Consulo support) for questions on development and contribution.
-* [Nick Volynkin](mailto:nick.volynkin@gmail.com?subject=Consulo support) for documentation issues.
 
 You may write in English or Russian.
