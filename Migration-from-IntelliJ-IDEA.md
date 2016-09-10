@@ -3,27 +3,27 @@ Actual to 2+ version
 
 ### Platform changes
  * Plugin removed from platform. They plugin ids:
-    * Java > **org.consulo.java** (and removed his old id, **com.intellij.modules.java** )
+    * Java > **consulo.java** (and removed his old id, **com.intellij.modules.java** )
     * Xml > **com.intellij.xml**
     * RegExp > **com.intellij.regexp**
     * Images > **com.intellij.images**
  * Added plugin named **Core** have id **com.intellij**. It holder for all extensions/actions/extensionPoints for platform
- * IDEA build number **!=** Consulo build number. That why since-build & until-build tag will not work (if it has idea build number)
+ * IDEA build number **!=** Consulo build number.
  * Now some IntelliJ Platform plugins ids is not working anymore
     * **com.intellij.modules.lang** > not need to write. It will throw 'plugin not found'
     * **com.intellij.modules.platform** > not need to write. It will throw 'plugin not found'
     * **com.intellij.modules.vcs** > not need to write. It will throw 'plugin not found'
     * **com.intellij.modules.xdebugger** > not need to write. It will throw 'plugin not found'
     * **com.intellij.modules.ultimate** > obsolete (we don't have Ultimate version)
-    * **com.intellij.modules.ruby** > obsolete. Use **org.consulo.ruby**. See [plugin repo](https://github.com/consulo-incubator/consulo-ruby)
-    * **com.intellij.modules.python** > obsolete. Use **org.consulo.python**. See [plugin repo](https://github.com/consulo/consulo-python)
+    * **com.intellij.modules.ruby** > obsolete. Use **consulo.ruby**. See [plugin repo](https://github.com/consulo-incubator/consulo-ruby)
+    * **com.intellij.modules.python** > obsolete. Use **consulo.python**. See [plugin repo](https://github.com/consulo/consulo-python)
     * **com.intellij.modules.objc** > obsolete (we don't have ObjC implementation)
 
 ### API changes
  * Parsing API changes:
      * language version api.
-         * `ParserDefinition#createLexer(Project)` -> `ParserDefinition#createLexer(Project, LanguageVersion)`
-         * `ParserDefinition#createParser(Project)` -> `ParserDefinition#createParser(Project, LanguageVersion)`
+         * `ParserDefinition#createLexer(Project)` -> `ParserDefinition#createLexer(LanguageVersion)`
+         * `ParserDefinition#createParser(Project)` -> `ParserDefinition#createParser(LanguageVersion)`
          * `ParserDefinition#getWhitespaceTokens()` -> `ParserDefinition#createParser(LanguageVersion)`
          * `ParserDefinition#getCommentTokens()` -> `ParserDefinition#getCommentTokens(LanguageVersion)`
          * `ParserDefinition#getStringLiteralElements()` -> `ParserDefinition#getStringLiteralElements(LanguageVersion)`
