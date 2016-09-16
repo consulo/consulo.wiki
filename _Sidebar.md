@@ -6,8 +6,8 @@
 	* [Setting up Consulo for Unity3d](https://github.com/consulo/consulo-unity3d/wiki/1.-Setup-and-Usage)
 	* [Paths to system directories](https://github.com/consulo/consulo/wiki/Paths-to-system-directories)
 * Keymap
-        * [Windows & Linux](https://github.com/consulo/consulo/wiki/Keymap-(Windows-&-Linux))
-        * [Mac OS]()
+	* [Windows & Linux](https://github.com/consulo/consulo/wiki/Keymap-(Windows-&-Linux))
+	* [Mac OS](https://github.com/consulo/consulo/wiki/Keymap-(Mac-OS))
 * Troubleshooting
 	* [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
 	* [Getting support](https://github.com/consulo/consulo/wiki/Getting-support)
