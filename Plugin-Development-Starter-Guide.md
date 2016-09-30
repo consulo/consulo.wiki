@@ -19,6 +19,8 @@ Press the `Browse Repositories` button.
 
 1.2 In the list of plugins pick the following plugins and click `[Install plugin]` button in the right bar:
  * Consulo Plugin DevKit
+ * Lombok
+ * GWT (*only for consulo repo*)
  * Groovy (*only for consulo-groovy repo*)
  * Scala (*only for consulo-scala repo*)
  * Ruby (*only for consulo-ruby repo*)
