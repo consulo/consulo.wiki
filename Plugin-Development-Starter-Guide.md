@@ -50,7 +50,7 @@ _NOTE: JDK should be named '1.6'_
 
 2.7 Choose path to the Consulo IDE install directory. (Consulo is the Consulo Plugin SDK itself)
 
-_NOTE: Consulo SDK should be named 'Consulo 1.SNAPSHOT'. If it is not already named that, right click the name, click Copy and put 'Consulo 1.SNAPSHOT' as the name_
+_NOTE: Consulo SDK should be named 'Consulo SNAPSHOT'. If it is not already named that, right click the name, click Copy and put 'Consulo SNAPSHOT' as the name_
 
 2.8 Press `[Apply]` and `[OK]`
 
