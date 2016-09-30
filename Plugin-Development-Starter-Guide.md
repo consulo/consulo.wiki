@@ -6,6 +6,8 @@ This guide is for Consulo IDE & plugins developers. If you use Consulo for any o
 ## Before you start
 Before you start developing plugins for/with Consulo IDE please read this article and make sure that you have passed all the following steps. Any experience with Intellij IDEA is helpful but not required at all.
 
+This guide only for Consulo 2+. First version is outdated, and not supported
+
 ## 1. Install all plugins required for development.
 1.1 Open the `Browse Repositories` window.
 
