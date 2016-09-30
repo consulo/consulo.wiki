@@ -52,7 +52,9 @@ _NOTE: JDK should be named '1.6'_
 
 _NOTE: Consulo SDK should be named 'Consulo SNAPSHOT'. If it is not already named that, right click the name, click Copy and put 'Consulo SNAPSHOT' as the name_
 
-2.8 Press `[Apply]` and `[OK]`
+2.8 This step only for main repository (**consulo**) Press '+' and choose `GWT', select directory with GWT bundle (required GWT 2.7+). SDK name is 'gwt-2.7.0'
+
+2.9 Press `[Apply]` and `[OK]`
 
 ![Bundles](http://klikr.org/ecdf78521c854696220370b06b43.gif)
 
