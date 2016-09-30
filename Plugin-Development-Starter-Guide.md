@@ -62,10 +62,6 @@ _NOTE: Consulo SDK should be named 'Consulo SNAPSHOT'. If it is not already name
 
 Click `Actions -> Open project` and select the path to the project.
 
-Most of the plugins are dependent on other plugins. You can see the full list of dependencies in the `README.md` file in the plugin repository.
-  
-![Build Status](http://must-be.org/vulcan/statusImage?name=consulo-lombok)
-
 To download dependencies, right click on the project directory and select 'Download/Update Dependencies'
 
 ![Dependencies](http://klikr.org/ba35c4bae4a237ea9ddb6edef535.gif)
