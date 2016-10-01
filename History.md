@@ -22,6 +22,8 @@ When JetBrains opened IDEA 9, i was really thankful for that. At that moment i t
  ```
 But, anybody can create own type with Java - and will lose all support handled with _JAVA_MODULE_ check. Facets was created to fix this problem (and others). But **Java** implement was not rewrited intro new API. Later JB introduced **Frameworks** as replacement of **Facets**. But they stopped at midway. And now we have a zoo of many module extensible api
 
+* SDKs. At 2013(and today 2016) - every module can have only one SDK, as example java module - JDK. But we live in not ideal world, where that not work. For example Android module contains JDK + ADK(android developer kit), and now IDEA created two-faced SDK (inherit java, but looks like Android). That not bad - but not good too, for example when you have **three** SDKs in module. This way is really bad, and not changed in years - because platform code depend on it.
+
 * Missed documentation (its now documentation is more powerful). Sometimes you have few roads for implement feature. Almost all Jetbrains plugin examples is really bad, their way(for example reference implement) is not used in real life.
 
 * and more
