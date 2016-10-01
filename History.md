@@ -33,3 +33,4 @@ When i created stable version of Consulo, i started working on C# plugin.
 
 # end of 2016
 I stabilized Consulo(and their plugins) and decided to get grid of my legacy code and services. At this moment i started **2.0** version.
+And now you can see new domain **consulo.io**
