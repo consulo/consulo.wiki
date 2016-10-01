@@ -1,5 +1,4 @@
 * [Home](https://github.com/consulo/consulo/wiki)
-
 <!--
 * [History](https://github.com/consulo/consulo/wiki/History)
 -->
