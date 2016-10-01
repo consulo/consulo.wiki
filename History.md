@@ -1,6 +1,6 @@
 #### If you read this - please note, this article is draft, and wrote with many errors
 
-# Before 2013
+# 2013-2014
 Three year ago i started Consulo ([first commit](https://github.com/consulo/consulo/commit/03258fe65008cbc31e6dd9ea23b7a22090351982)).
 
 First of all i wanted to create IDE where i will work all day, without opened two(or more) IDE instances. My primary IDE was IDEA(7 or 8), but it was only for Java. I worked with C#(or C++) in VS too. It was really painful - trying setup different IDEs for one style.
@@ -13,7 +13,7 @@ When JetBrains opened IDEA 9, i was really thankful for that. At that moment i t
 
 * Java inside platform code. At 2013(and today 2016) - java implementation packed in platform jar. And that not bad. But. All class names are legacy, and don't have prefix(or suffix) **java**. And you can't say where *java* implement and where *platform*. Furthermore **java impl** provided few bad hacks inside platform - and you can't change it.
 
-* Missed documentation (its now documentation is more powerful - today). Sometimes you have few roads for implement feature. Almost all Jetbrains plugin examples is really bad, their way(for example reference implement) is not used in real life.
+* Missed documentation (its now documentation is more powerful). Sometimes you have few roads for implement feature. Almost all Jetbrains plugin examples is really bad, their way(for example reference implement) is not used in real life.
 
 
 
