@@ -7,10 +7,11 @@ First of all i wanted to create IDE where i will work all day, without opened tw
 
 Sometimes i catch some painful bugs in closed plugins. And waited few month for next versions with fix. At that moment i really became "hater" of closed source.
 
-When JetBrains opened IDEA 9, i was really thankful for that. At that moment i tried write more powerful plugins for IDEA. An i found some problems of IDEA:
+When JetBrains opened IDEA 9, i was really thankful for that. At that moment i tried write more powerful plugins for IDEA. And i found some problems of IDEA:
+
+* Micro IDEs. When you write a IntelliJ plugin, and want cover IDEA + Micro IDE you need write "badcode" for it. It's because IntelliJ platform don't known anything about IDEs - and you need always handle different platforms. IDEA fr example have more powerful **Project Stucture** window and you can provide self settings in it, but micro IDEs don't have it, and *dance as you wish*
 
 * Missed documentation (its now documentation is more powerful - today). Sometimes you have few roads for implement feature. Almost all Jetbrains plugin examples is really bad, their way(for example reference implement) is not used in real life.
-* "Some" legacy.
 
 
 
