@@ -20,7 +20,7 @@ When JetBrains opened IDEA 9, i was really thankful for that. At that moment i t
 
  return false
  ```
-But, anybody can create own type with Java - and will lose all support handled with _JAVA_MODULE_ check
+But, anybody can create own type with Java - and will lose all support handled with _JAVA_MODULE_ check. Facets was created to fix this problem (and others). But **Java** implement was not rewrited intro new API.
 
 * Missed documentation (its now documentation is more powerful). Sometimes you have few roads for implement feature. Almost all Jetbrains plugin examples is really bad, their way(for example reference implement) is not used in real life.
 
