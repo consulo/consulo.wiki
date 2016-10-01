@@ -1,5 +1,5 @@
 * [Home](https://github.com/consulo/consulo/wiki)
-* [Future: Version 2](https://github.com/consulo/consulo/wiki/Migration-from-1.0-to-2-)
+* [Future: Version 2](https://github.com/consulo/consulo/wiki/Future-version.-Say-goodbye-for-1.0)
 * [Our supporters](https://github.com/consulo/consulo/wiki/Our-supporters)
 * Installation and setup
 	* [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
