@@ -1,6 +1,6 @@
 #### If you read this - please note, this article is draft, and wrote with many errors
 
-# 2013-2014
+# start of 2013
 Three year ago i started Consulo ([first commit](https://github.com/consulo/consulo/commit/03258fe65008cbc31e6dd9ea23b7a22090351982)).
 
 First of all i wanted to create IDE where i will work all day, without opened two(or more) IDE instances. My primary IDE was IDEA(7 or 8), but it was only for Java. I worked with C#(or C++) in VS too. It was really painful - trying setup different IDEs for one style.
