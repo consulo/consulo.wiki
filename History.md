@@ -11,7 +11,7 @@ When JetBrains opened IDEA 9, i was really thankful for that. At that moment i t
 
 * Micro IDEs. When you write a IntelliJ plugin, and want cover IDEA + Micro IDE you need write "badcode" for it. It's because IntelliJ platform don't known anything about IDEs - and you need always handle different platforms by own code. IDEA for example have more powerful **Project Stucture** window and you can provide self settings in it, but micro IDEs don't have it, and *dance as you wish*.
 
-* Very slow evolution. Legacy API. Copy&paste life. 
+* Java inside platform code. At 2013(and today 2016) - java implementation packed in platform jar. And that not bad. But. All class names are legacy, and don't have prefix(or suffix) **java**. And you can't say where *java* implement and where *platform*. Furthermore **java impl** provided few bad hacks inside platform - and you can't change it.
 
 * Missed documentation (its now documentation is more powerful - today). Sometimes you have few roads for implement feature. Almost all Jetbrains plugin examples is really bad, their way(for example reference implement) is not used in real life.
 
