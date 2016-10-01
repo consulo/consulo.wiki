@@ -13,14 +13,14 @@ When JetBrains opened IDEA 9, i was really thankful for that. At that moment i t
 
 * Java inside platform code. At 2013(and today 2016) - java implementation packed in platform jar. And that not bad. But. All class names are legacy, and don't have prefix(or suffix) **java**. And you can't say where *java* implement and where *platform*. Furthermore **java impl** provided few bad hacks inside platform - and you can't change it.
 
-* Not flexable module settings. Bad guys aka **ModuleType** or **Facet**. All modules in IDEA have **type**. It can be for example **Java module** or **Plugin Module**(idea plugin dev module). Oh wait, what you mean **Plugin Module**? It's a **Java module** with another **intellij classpath**. But in IDEA - it's own substance. And when you write some **java** analyzer you need write check like this:
-```
-if(type.equals("JAVA_MODULE") || type.equals("PLUGIN_MODULE") 
-  return true;
+* Not flexable module settings. Bad guys aka **ModuleType** or **Facet**. All modules in IDEA have **type**. It can be for example **Java module** or **Plugin Module**(idea plugin dev module). Oh wait, what you mean **Plugin Module**? It's a **Java module** with **intellij classpath**. But in IDEA - it's own substance. And when you write some **java** extend plugin you need write check like this:
+ ```
+ if(type.equals("JAVA_MODULE") || type.equals("PLUGIN_MODULE") 
+   return true;
 
-return false
-```
-But, anybody can create own type with Java - and will lose all support.
+ return false
+ ```
+But, anybody can create own type with Java - and will lose all support handled with _JAVA_MODULE_ check
 
 * Missed documentation (its now documentation is more powerful). Sometimes you have few roads for implement feature. Almost all Jetbrains plugin examples is really bad, their way(for example reference implement) is not used in real life.
 
