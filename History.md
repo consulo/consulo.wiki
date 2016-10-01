@@ -1,2 +1,3 @@
+## STUB
 
-Three year ago i started Consulo ([first commit](https://github.com/consulo/consulo/commit/03258fe65008cbc31e6dd9ea23b7a22090351982)). First of all i wanted to create IDE where i will work all day, without opened two(or more) windows.
+Three year ago i started Consulo ([first commit](https://github.com/consulo/consulo/commit/03258fe65008cbc31e6dd9ea23b7a22090351982)). First of all i wanted to create IDE where i will work all day, without opened two(or more) windows. My primary IDE was IDEA(7 or 8), but it was only for Java. I worked in VS too, with C# or C++. It was really painfull - trying setup different IDEs for one style. I wrote some small plugins for IDEA.
