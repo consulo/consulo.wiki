@@ -40,13 +40,13 @@
 
 ### Linux
    *  **Any:** 
-      - `${home-directory}/.ConsuloData`
+      - `${home-directory}/.consul0_settings`
           - config - configuration directory
           - config/plugins - plugin directory
           - system/log - log directory
 
 ### Mac OS
    * **Any**
-     - `~/Library/Preferences/ConsuloData` - configuration directory
-     - `~/Library/Application Support/ConsuloData` - plugin directory
-     - `~/Library/Logs/ConsuloData` - log directory
+     - `~/Library/Preferences/Consulo` - configuration directory
+     - `~/Library/Application Support/Consulo` - plugin directory
+     - `~/Library/Logs/Consulo` - log directory
