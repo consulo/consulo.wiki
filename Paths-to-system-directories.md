@@ -35,12 +35,10 @@
           - config/plugins - plugin directory
           - system/log - log directory
    * **Windows Vista, 7, 8, 8.1, 10:**
-      - `${system-drive}/Users/${user-name}/.ConsuloData`
-          - config - configuration directory
-          - config/plugins - plugin directory
-          - system/log - log directory
       - `${system-drive}/Users/${user-name}/AppData/Local/Consulo` - configuration directory
       - `${system-drive}/Users/${user-name}/AppData/Local/Consulo/plugins` - plugin directory
+      - `${system-drive}/Users/${user-name}/AppData/Roaming/Consulo/log` - log directory
+
 ### Linux
    *  **Any:** 
       - `${home-directory}/.ConsuloData`
