@@ -1,4 +1,4 @@
-# 1.0
+# 1.0 (paths for 2.0 version below)
 
 ### Windows
    * **Windows XP:**
