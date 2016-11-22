@@ -5,7 +5,7 @@
 	* [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
 	* [Setting up Consulo for Unity3d](https://github.com/consulo/consulo-unity3d/wiki/1.-Setup-and-Usage)
 	* [Paths to system directories](https://github.com/consulo/consulo/wiki/Paths-to-system-directories)
-        * [Java 9 Runtime](https://github.com/consulo/consulo/wiki/Java-9-Runtime)
+	* [Java 9 Runtime](https://github.com/consulo/consulo/wiki/Java-9-Runtime)
 * Keymap
 	* [Windows & Linux](https://github.com/consulo/consulo/wiki/Keymap-(Windows-&-Linux))
 	* [Mac OS](https://github.com/consulo/consulo/wiki/Keymap-(Mac-OS))
