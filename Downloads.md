@@ -1,4 +1,4 @@
->> This page contains links for new version of Consulo. Previous version you can download here https://github.com/consulo/consulo/wiki/Obsolete-Download-(version-1)
+>> This page contains links for new version of Consulo(Consulo 2). Previous version you can download here https://github.com/consulo/consulo/wiki/Obsolete-Download-(version-1)
 
 ## Links
 
