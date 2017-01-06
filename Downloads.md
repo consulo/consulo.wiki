@@ -1,5 +1,7 @@
 ## Links
 
+>> This page contains links for new version of Consulo. Previous version you can download here https://github.com/consulo/consulo/wiki/Obsolete-Download-(version-1)
+
 ##### general builds (with bundled jre)
  * [Windows with JRE 32bit](https://hub.consulo.io/api/repository/download?channel=nightly&platformVersion=SNAPSHOT&pluginId=consulo-win&zip=true)
  * [Windows with JRE 64bit](https://hub.consulo.io/api/repository/download?channel=nightly&platformVersion=SNAPSHOT&pluginId=consulo-win64&zip=true)
