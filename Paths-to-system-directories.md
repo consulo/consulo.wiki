@@ -12,7 +12,7 @@
 
 ### Linux
    *  **Any:** 
-      - `${home-directory}/.consul0_settings`
+      - `${home-directory}/.consulo_settings`
           - config - configuration directory
           - config/plugins - plugin directory
           - system/log - log directory
