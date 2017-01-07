@@ -4,7 +4,7 @@
    * **Windows XP:**
       - `${system-drive}/Users/${user-name}/Application Data/Consulo/` - configuration directory
       - `${system-drive}/Users/${user-name}/Application Data/Consulo/plugins` - plugin directory
-      - `${system-drive}/Users/${user-name}/Local Settings/Application Data//Consulo/log` - log directory
+      - `${system-drive}/Users/${user-name}/Local Settings/Application Data/Consulo/log` - log directory
    * **Windows Vista, 7, 8, 8.1, 10:**
       - `${system-drive}/Users/${user-name}/AppData/Roaming/Consulo` - configuration directory
       - `${system-drive}/Users/${user-name}/AppData/Roaming/Consulo/plugins` - plugin directory
