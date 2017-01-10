@@ -5,6 +5,7 @@
    * Write & Migrate to new error reporter
    * Write & Migrate to new plugin & platform repository
    * Write service for cloud setting storage (not done)
+ * Massive code cleanup in all organization.
 
 ## Web services
  * **https://consulo.io** main site
