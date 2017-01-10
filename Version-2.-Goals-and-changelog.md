@@ -9,6 +9,9 @@
 ## Web services
  * **https://consulo.io** main site
  * **https://ci.consulo.io** Jenkins
+ * **https://hub.consulo.io** user area service
+    * **https://hub.consulo.io/repo** platform & plugin repository
+    * **https://hub.consulo.io/dash** user access to error reports (settings, etc in future)
 
 ## Short list of changes
 
