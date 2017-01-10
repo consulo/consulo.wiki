@@ -1,7 +1,10 @@
-## Main goal 
+## Main goals
+ * Fully migrate to new domain **consulo.io**
  * Rewrite all webservices
    * Migrate from Vulcan to Jenkins
-   * 
+   * Write & Migrate to new error reporter
+   * Write & Migrate to new plugin & platform repository
+   * Write service for cloud setting storage (not done)
 
 ## Short list of changes
 
