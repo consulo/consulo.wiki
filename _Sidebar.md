@@ -16,7 +16,6 @@
 * Contributing to the Consulo IDE
 	* [Setting up environment for plugin development](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
 * [SDK Overview](https://github.com/consulo/consulo/wiki/SDK_Overview)
-	* [Lombok Annotations](https://github.com/consulo/consulo/wiki/Lombok-Annotations)
 	* [UI](https://github.com/consulo/consulo/wiki/UI)
 	* Etc
 		* [Migrating from IntelliJ](https://github.com/consulo/consulo/wiki/Migration-from-IntelliJ-IDEA)
