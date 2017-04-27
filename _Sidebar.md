@@ -12,7 +12,6 @@
 * Troubleshooting
 	* [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
 	* [Getting support](https://github.com/consulo/consulo/wiki/Getting-support)
-	* [Plugins unavailable for download](https://github.com/consulo/consulo/wiki/Plugins-unavailable-for-download)
 * Contributing to the Consulo IDE
 	* [Setting up environment for plugin development](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
 * [SDK Overview](https://github.com/consulo/consulo/wiki/SDK_Overview)
