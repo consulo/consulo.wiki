@@ -1,4 +1,11 @@
 Need add those lines to vm options file
+
+### New Options
+```
+--permit-illegal-access
+```
+
+### Old options
 ```
 --add-exports=java.desktop/sun.awt=ALL-UNNAMED
 --add-exports=java.base/sun.net.www.protocol.jar=ALL-UNNAMED
