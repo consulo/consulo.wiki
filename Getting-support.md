@@ -6,4 +6,4 @@ If you need support, please try the following:
     * [Unity3d](https://github.com/consulo/consulo/wiki/Setting-up-Consulo-for-Unity3d-projects)
 * If you have found a bug, [follow this instruction](https://github.com/consulo/consulo/wiki/How-do-I-report-a-bug-in-Consulo).
 
-In most cases please use our [forum](https://discuss.consulo.io)
+In most cases please use our [forum](https://discuss.consulo.io).
