@@ -5,7 +5,7 @@ Consulo consists of two parts:
       * sh script on linux
   * **platform part** (updatable)
 
-Sometimes (not often) major issues reported, which **required update boot part**. For update boot part - need only re-download Consulo, and replace it by **new build**.
+Sometimes (not often) major issues reported, which **required changes in boot part**. For update boot part - need only re-download Consulo, and replace it by **new build**.
 
 All settings will be not changed.
 
