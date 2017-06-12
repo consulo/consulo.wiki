@@ -10,4 +10,4 @@ Sometimes (not often) major issues reported, which **required update boot part**
 All settings will be not changed.
 
 List of major boot issues is:
-* [Platform not updated without admin rights, when Consulo placed under Program Files directory] (https://github.com/consulo/consulo/issues/280)
+* [Platform not updated without admin rights, when Consulo placed under Program Files directory](https://github.com/consulo/consulo/issues/280)
