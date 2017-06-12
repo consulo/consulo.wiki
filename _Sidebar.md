@@ -11,8 +11,8 @@
 	* [Mac OS](https://github.com/consulo/consulo/wiki/Keymap-(Mac-OS))
 * Troubleshooting
 	* [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
+	* [Major boot changes](https://github.com/consulo/consulo/wiki/Major-boot-changes)
 	* [Getting support](https://github.com/consulo/consulo/wiki/Getting-support)
-        * [Major boot changes](https://github.com/consulo/consulo/wiki/Major-boot-changes)
 * Contributing to the Consulo IDE
 	* [Setting up environment for plugin development](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
 * [SDK Overview](https://github.com/consulo/consulo/wiki/SDK_Overview)
