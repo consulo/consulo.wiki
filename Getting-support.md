@@ -1,8 +1,3 @@
-<!-- Type: Instruction -->
-<!-- Target audience: new and experienced Consulo users -->
-<!-- Document purpose: give instructions on getting a support -->
-<!-- Client: Consulo developers -->
-
 # Getting support
 If you need support, please try the following:
 
@@ -11,10 +6,4 @@ If you need support, please try the following:
     * [Unity3d](https://github.com/consulo/consulo/wiki/Setting-up-Consulo-for-Unity3d-projects)
 * If you have found a bug, [follow this instruction](https://github.com/consulo/consulo/wiki/How-do-I-report-a-bug-in-Consulo).
 
-<!-- Search for your issue in the repository issues. (How to find the appropriate repository). -->
-
-In any case, feel free to email the developers.
-
-* [Valeriy Semenchuk](mailto:vistall.valeriy@gmail.com?subject=Consulo support) for questions on development and contribution.
-
-You may write in English or Russian.
+In most cases please use our [forum](https://discuss.consulo.io)
