@@ -11,3 +11,4 @@ All settings will be not changed.
 
 List of major boot issues is:
 * [Platform not updated without admin rights, when Consulo placed under Program Files directory](https://github.com/consulo/consulo/issues/280)
+* [After update consulo can't start happen second time](https://github.com/consulo/consulo/issues/256)
