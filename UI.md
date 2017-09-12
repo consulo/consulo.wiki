@@ -1,6 +1,6 @@
 Consulo provide UI API - implementation will be work at Desktop & Web Browsers.
 
-Desktop implementation based on **Swing**, and Web on **GWT**
+Desktop implementation based on **Swing**, and Web on **GWT** (with **Vaadin** as transport + ui system)
 
 For default - any plugins don't known about **Swing** or **GWT**
 
