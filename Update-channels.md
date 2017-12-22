@@ -15,6 +15,8 @@ You can always change channel in settings
 
 ![](http://klikr.org/d5c515063fe6bb59e70afdefbf1e.png)
 
+And then click **About -> Check for updates**
+
 # WARNING
 
 In **nightly** / **alpha** channel sometimes plugins don't have builds for new platform (for example compilation failed)
