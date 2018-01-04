@@ -10,6 +10,3 @@ Classes:
    * ```#isUIThread()``` - will return true if we inside UI Thread
    * ```#give(Runnable)``` - run task inside UI Thread
    * ```#get()``` - will return UIAccess instance if call inside UI thread, otherwise throw exception
-
-* ```consulo.ui.Components``` - class provide factory for base UI components
-* ```consulo.ui.Layouts``` - class provide factory for base UI layouts
