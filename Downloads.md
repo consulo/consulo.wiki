@@ -9,13 +9,3 @@
 
 
 
-
-
-
-
-##### advanced builds (without jre)
- * [Windows](https://hub.consulo.io/api/repository/download?channel=release&platformVersion=SNAPSHOT&id=consulo-win-no-jre&zip=true)
- * [Linux](https://hub.consulo.io/api/repository/download?channel=release&platformVersion=SNAPSHOT&id=consulo-linux-no-jre)
- * [macOS](https://hub.consulo.io/api/repository/download?channel=release&platformVersion=SNAPSHOT&id=consulo-mac-no-jre)
-
-
