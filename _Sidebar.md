@@ -5,7 +5,7 @@
 	* [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
 	* [Setting up Consulo for Unity3d](https://github.com/consulo/consulo-unity3d/wiki/1.-Setup-and-Usage)
 	* [Paths to system directories](https://github.com/consulo/consulo/wiki/Paths-to-system-directories)
-        * [HiDPI](https://github.com/consulo/consulo/wiki/HiDPI)
+	* [HiDPI](https://github.com/consulo/consulo/wiki/HiDPI)
 * Keymap
 	* [Windows & Linux](https://github.com/consulo/consulo/wiki/Keymap-(Windows-&-Linux))
 	* [Mac OS](https://github.com/consulo/consulo/wiki/Keymap-(Mac-OS))
