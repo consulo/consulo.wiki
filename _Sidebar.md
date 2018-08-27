@@ -13,6 +13,7 @@
 	* [Frequently Asked Questions](https://github.com/consulo/consulo/wiki/Frequently-Asked-Questions)
 	* [Major boot changes](https://github.com/consulo/consulo/wiki/Major-boot-changes)
 	* [Getting support](https://github.com/consulo/consulo/wiki/Getting-support)
+        * [HiDPI](https://github.com/consulo/consulo/wiki/HiDPI)
 * Contributing to the Consulo IDE
 	* [Setting up environment for plugin development](https://github.com/consulo/consulo/wiki/Plugin-Development-Starter-Guide)
 * [SDK Overview](https://github.com/consulo/consulo/wiki/SDK_Overview)
