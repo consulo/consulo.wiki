@@ -2,7 +2,7 @@
 
 Consulo has four public update channels, and one internal (in parentheses iteration information):
 
- * **release** (every week, new builds come at monday)
+ * **release** by hand on my own will (@VISTALL)
  * **beta** (every day new builds come at 00:00)
  * **alpha** (every hour new builds come at **:00)
  * **nightly** (after each commit to platform or plugin)
