@@ -20,3 +20,5 @@ And then click **About -> Check for updates**
 # WARNING
 
 In **nightly** / **alpha** channel sometimes plugins don't have builds for new platform (for example compilation failed)
+
+**Keep calm - Consulo do not allow update, if some plugins missed, you will get warning about it.**
