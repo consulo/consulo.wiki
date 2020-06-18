@@ -1,5 +1,5 @@
 ### Platform changes
- * Plugin removed from platform. They plugin ids:
+ * Plugins removed from platform. They plugin ids:
     * Java > **consulo.java** (and removed his old id, **com.intellij.modules.java** )
     * Xml > **com.intellij.xml**
     * RegExp > **com.intellij.regexp**
