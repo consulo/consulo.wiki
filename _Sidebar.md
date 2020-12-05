@@ -1,6 +1,5 @@
 * [Home](https://github.com/consulo/consulo/wiki)
 * [Our supporters](https://github.com/consulo/consulo/wiki/Our-supporters)
-* [Donation](https://github.com/consulo/consulo/wiki/Donation)
 * [Update channels](https://github.com/consulo/consulo/wiki/Update-channels)
 * Installation and setup
 	* [Downloads](https://github.com/consulo/consulo/wiki/Downloads)
